@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "aurora",
   "name": "Aurora · Chakra Sound & Meditation",
-  "version": "1.4.3",
-  "updated": "2026-11-22",
+  "version": "1.4.4",
+  "updated": "2026-11-29",
   "description": "Aurora — chakra tones, binaural beats and a breathing guide for relaxation and meditation, synthesised live in your browser. Not medicine or treatment. No accounts, no tracking, no network requests.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "aurora.",
     "aurora.__t"
   ],
-  "sizeBytes": 824116,
-  "sha256": "6c5ca4b013d727e38c069950d865a1683a07f5a0fc23ce7f2387a7dcbdbaa98f",
+  "sizeBytes": 831515,
+  "sha256": "148a6c13c52d21d0a87288c55025f3f9ec89cdc053c1f5a551c13c15219bde37",
   "csp": {
     "present": true,
     "directives": {
