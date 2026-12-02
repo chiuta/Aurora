@@ -78,7 +78,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. Il n'a pas besoin d'
 
 ## Licence
 
-MIT pour le code et la structure de l'application — voir le fichier `LICENSE`. Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
+Apache-2.0 pour le code et la structure de l'application — voir le fichier `LICENSE`. Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
 
 La déclaration figure aussi dans l'en-tête de `index.html` et dans le pied de page de l'application (RO + EN).
 

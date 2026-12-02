@@ -82,7 +82,7 @@ Descarcă `index.html` și deschide-l în browser. Nu necesită internet pentru 
 
 ## Licență
 
-MIT pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
 Declarația apare și în antetul `index.html` și în subsolul aplicației (RO + EN).
 

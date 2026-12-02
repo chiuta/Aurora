@@ -78,7 +78,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Sie benötigt kein I
 
 ## Lizenz
 
-MIT für den Code und die Struktur der Anwendung — siehe die Datei `LICENSE`. Eventuell in der Datei enthaltene Bibliotheken von Drittanbietern behalten ihre eigenen Lizenzen.
+Apache-2.0 für den Code und die Struktur der Anwendung — siehe die Datei `LICENSE`. Eventuell in der Datei enthaltene Bibliotheken von Drittanbietern behalten ihre eigenen Lizenzen.
 
 Die Erklärung steht auch im Kopf von `index.html` und in der Fußzeile der Anwendung (RO + EN).
 

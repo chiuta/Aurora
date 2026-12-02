@@ -79,7 +79,7 @@ Scarica `index.html` e aprilo in un browser. Non richiede internet per funzionar
 
 ## Licenza
 
-MIT per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
+Apache-2.0 per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
 
 La dichiarazione compare anche nell'intestazione di `index.html` e nel piè di pagina dell'applicazione (RO + EN).
 

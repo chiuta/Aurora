@@ -78,7 +78,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. A működé
 
 ## Licenc
 
-MIT az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetlegesen szereplő harmadik féltől származó könyvtárak megtartják saját licencüket.
+Apache-2.0 az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetlegesen szereplő harmadik féltől származó könyvtárak megtartják saját licencüket.
 
 A nyilatkozat az `index.html` fejlécében és az alkalmazás láblécében is megjelenik (RO + EN).
 

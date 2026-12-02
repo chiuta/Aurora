@@ -78,7 +78,7 @@ Descarregue `index.html` e abra-o num navegador. Não precisa de internet para f
 
 ## Licença
 
-MIT para o código e a estrutura da aplicação — veja o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 para o código e a estrutura da aplicação — veja o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 A declaração aparece também no cabeçalho de `index.html` e no rodapé da aplicação (RO + EN).
 
