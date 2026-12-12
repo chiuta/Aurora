@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versão:** 1.4.4 · **Última atualização:** 2026-11-30
+**Versão:** 1.4.5 · **Última atualização:** 2026-12-13
 
 **Estado:** estável; ligação «veja também» aos geradores de frequências · **Offline:** completo (sem pedidos de rede)
 
