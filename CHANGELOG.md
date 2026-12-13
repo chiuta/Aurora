@@ -1,5 +1,9 @@
 # Jurnal de modificări — Aurora
 
+## Unreleased
+
+- New: keyboard shortcuts 1-9 (chakra), Z (zen), M (mute); shortcuts window updated in all languages; test tests/keys.test.mjs.
+
 ## 1.4.5 — 2026-12-13
 
 Audit adversarial din 13 decembrie 2026.

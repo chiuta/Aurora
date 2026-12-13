@@ -59,7 +59,8 @@ Modules pasted into `index.html`: `core`, `label`, `bundle`, `qr`. The kit's "Tr
 6. For binaural beats, open the "Binaural beats" section, choose "Beat" and use headphones.
 7. For breathing, choose a pattern from "Breathing"; `B` switches to the next pattern; `?` opens the breathing guide.
 8. In "Session" set the "Duration" and, if you wish, "Chakra journey".
-9. Escape closes the windows and exits zen mode.
+9. New shortcuts: `1`-`9` jump to a chakra (top to bottom), `Z` toggles zen mode, `M` mutes/unmutes (listed in the shortcuts window in all 11 languages; test: `node tests/keys.test.mjs`).
+10. Escape closes the windows and exits zen mode.
 10. Saving data: "Export settings" downloads `aurora-settings.json`; "Import settings" reloads it; "Reset to defaults" returns to the default values.
 
 ## Warning

@@ -16,8 +16,8 @@
     "aurora.",
     "aurora.__t"
   ],
-  "sizeBytes": 848078,
-  "sha256": "9bcdae370f2ae0dcc66d9cb27f509cc2abaf43f3c78293e4de550c9fb6ee3e5c",
+  "sizeBytes": 848386,
+  "sha256": "a9ef09b4f860542cff0ca2365d3a5c6d990749b98abda63558f4b2068a2744ad",
   "csp": {
     "present": true,
     "directives": {
@@ -69,7 +69,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
