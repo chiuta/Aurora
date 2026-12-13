@@ -1,5 +1,9 @@
 # Jurnal de modificări — Aurora
 
+## Neversionat — 2026-12-13 (remedieri P0)
+
+- Disclaimer vizibil permanent (nedismisibil) sub partea de sus a paginii, în limbile ro/en/fr/it/es/pt/de/hu (ca/hi/ar: textul englez ca rezervă): relaxare, nu sfat medical, oprește-te la amețeală/durere în piept, 112, volum scăzut, prudență la respirație în sarcină/boli cardiace sau respiratorii.
+
 ## 1.4.5 — 2026-12-13
 
 Audit adversarial din 13 decembrie 2026.
