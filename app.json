@@ -16,13 +16,13 @@
     "aurora.",
     "aurora.__t"
   ],
-  "sizeBytes": 884712,
-  "sha256": "88f9cf988cc5bc5ea7322b51ccd4a3091521bf7aa2e1942b775d2bdf7480f39b",
+  "sizeBytes": 887150,
+  "sha256": "2f125e99ed44f68c101921915f3271800869b3f9e31668ab1b275f5b08fe8635",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
