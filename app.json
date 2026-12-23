@@ -16,8 +16,8 @@
     "aurora.",
     "aurora.__t"
   ],
-  "sizeBytes": 887142,
-  "sha256": "f56196f3f5744e51d2684c55e899407b1881f27765a54e35a0c432f49ce92967",
+  "sizeBytes": 887135,
+  "sha256": "cdb936a5b19293556008789210579dfea568ec7eee0ced2e6ff428fe90e67d99",
   "csp": {
     "present": true,
     "directives": {
