@@ -1,5 +1,9 @@
 # Jurnal de modificări — Aurora
 
+## 1.5.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## Neversionat — 2026-12-13 (remedieri P0)
 
 - Disclaimer vizibil permanent (nedismisibil) sub partea de sus a paginii, în limbile ro/en/fr/it/es/pt/de/hu (ca/hi/ar: textul englez ca rezervă): relaxare, nu sfat medical, oprește-te la amețeală/durere în piept, 112, volum scăzut, prudență la respirație în sarcină/boli cardiace sau respiratorii.
