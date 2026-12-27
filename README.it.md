@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 1.5.0 · **Ultimo aggiornamento:** 2026-12-26
+**Versione:** 1.5.1 · **Ultimo aggiornamento:** 2026-12-27
 
 **Stato:** stabile; link «vedi anche» ai generatori di frequenze · **Offline:** completo (nessuna richiesta di rete)
 
